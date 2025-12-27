@@ -23,7 +23,7 @@ AllowNoIcons=yes
 OutputDir=installer
 OutputBaseFilename=SnapZoneSetup-{#MyAppVersion}
 ; Installer appearance
-SetupIconFile=snapzonelogo.png
+SetupIconFile=snapzonelogo.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 Compression=lzma2/max
 SolidCompression=yes
